@@ -336,7 +336,6 @@ Contributions are welcome! Please follow these steps:
 ## 📊 Project Stats
 
 ```
-📁 Lines of Code: ~800
 ⏱️ Development Time: 2 weeks
 📊 Dataset Size: 7,043 records
 🎯 Models Trained: 3 algorithms
